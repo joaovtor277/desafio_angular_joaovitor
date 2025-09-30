@@ -28,14 +28,14 @@ body {
  background: linear-gradient(200deg, var(--ford-blue-dark) 0%, var(--ford-blue) 100%);
 }
 
-/* --- Wrapper do Login (Fundo geral) --- */
+
 .login-wrapper {
   width: 100%;
-  max-width: 650px; /* Largura máxima do card de login */
+  max-width: 650px; 
   padding: 20px;
 }
 
-/* --- Card de Login --- */
+
 .login-card {
   background-color: #002d62;
   border-radius: 15px;
@@ -71,7 +71,7 @@ body {
 }
 
 .form-group {
-  text-align: left; /* Alinha labels e inputs à esquerda */
+  text-align: left; 
   margin-bottom: 25px;
 }
 
@@ -98,7 +98,7 @@ body {
   box-shadow: 0 0 0 3px rgba(0, 45, 98, 0.1);
 }
 
-/* --- Checkbox "Lembrar-me" --- */
+
 .form-check-group {
   display: flex;
   align-items: center;
@@ -111,7 +111,7 @@ body {
   width: 18px;
   height: 18px;
   margin-right: 10px;
-  accent-color: var(--ford-blue); /* Cor do checkbox */
+  accent-color: var(--ford-blue); 
 }
 
 .form-check-label {
@@ -120,7 +120,7 @@ body {
   cursor: pointer;
 }
 
-/* --- Botão de Login --- */
+
 .btn-login {
   width: 100%;
   padding: 15px;
@@ -140,7 +140,7 @@ body {
   transform: translateY(-2px);
 }
 
-/* --- Links de Rodapé do Login --- */
+
 .login-footer-links {
   display: flex;
   justify-content: space-between;

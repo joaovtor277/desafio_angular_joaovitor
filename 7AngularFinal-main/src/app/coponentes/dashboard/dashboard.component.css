@@ -1,30 +1,29 @@
-/* --- Variáveis de Cor e Estilos Globais --- */
-/* --- Paleta de Cores Azulada --- */
+
 :root {
   --ford-blue: #002d62;
   --ford-blue-dark: #001f45;
   
   /* MUDANÇAS AQUI */
-  --page-bg: #f0f4fa;            /* Fundo da página agora é um azul bem claro */
-  --border-color: #d0dae8;      /* Bordas com um tom azulado para combinar */
+  --page-bg: #f0f4fa;            
+  --border-color: #d0dae8;      
   --text-primary: #1e1e1e;
-  --text-secondary: #5a6a85;    /* Texto secundário com um tom de azul-acinzentado */
-  --white: #ffffff;             /* Fundo dos cards permanece branco para contraste */
+  --text-secondary: #5a6a85;    
+  --white: #ffffff;             
   --shadow: 0 6px 20px rgba(0, 45, 98, 0.08);
   --shadow-hover: 0 8px 25px rgba(0, 45, 98, 0.15);
 }
 
-/* Pequeno ajuste no body para usar a nova variável */
+
 body {
-  background-color: #002d62; /* MUDANÇA AQUI */
+  background-color: #002d62; 
   font-family: 'Poppins', sans-serif;
   padding: 20px;
 }
 
-/* --- Layout Principal do Dashboard --- */
+
 .dashboard-container {
   display: grid;
-  gap: 25px; /* Espaço entre os cards */
+  gap: 25px; 
   max-width: 1400px;
   margin: 0 auto;
   
@@ -39,7 +38,7 @@ body {
   justify-content: center;
 }
 
-/* --- Estilo Padrão dos Cards --- */
+
 .card {
   background-color: var(--white);
   border-radius: 12px;
@@ -60,7 +59,7 @@ body {
   margin-bottom: 20px;
 }
 
-/* --- Seletor de Veículos --- */
+
 .selector-card label {
   display: block;
   font-weight: 500;
@@ -78,14 +77,14 @@ body {
   background-color: #fcfcfc;
 }
 
-/* --- Grid de Estatísticas e Imagem --- */
+
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 25px;
 }
 
-/* --- Card de Estatísticas --- */
+
 .stats-wrapper {
   display: flex;
   justify-content: space-around;

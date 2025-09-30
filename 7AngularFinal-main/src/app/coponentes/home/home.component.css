@@ -1,8 +1,7 @@
-/* --- Estilos Globais e Reset --- */
-/* Importando Font Awesome se ainda não tiver */
+
 @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css');
 
-/* --- Estilos Gerais --- */
+
 :root {
   --ford-blue: #002d62;
   --ford-blue-dark: #001f45;
@@ -17,7 +16,6 @@ body {
   transition: padding-left 0.4s ease-in-out;
 }
 
-/* --- Estrutura do Sidebar --- */
 .sidebar {
   width: var(--sidebar-width);
   height: 100vh;
@@ -30,7 +28,7 @@ body {
   transition: width 0.4s ease-in-out;
 }
 
-/* --- Cabeçalho e Botão de Toggle --- */
+
 .sidebar-header {
   display: flex;
   align-items: center;
@@ -53,11 +51,11 @@ body {
   transition: transform 0.4s ease;
 }
 
-/* --- Links do Menu --- */
+
 .menu-links {
   list-style: none;
   padding: 10px 0;
-  flex-grow: 1; /* Faz esta seção crescer para empurrar o rodapé para baixo */
+  flex-grow: 1; 
 }
 
 .menu-links li a {
@@ -69,7 +67,7 @@ body {
   text-decoration: none;
   font-weight: 500;
   border-radius: 8px;
-  white-space: nowrap; /* Impede que o texto quebre linha durante a animação */
+  white-space: nowrap;
 }
 
 .menu-links li a .fa-solid {
@@ -88,7 +86,7 @@ body {
   color: var(--ford-blue);
 }
 
-/* --- Rodapé com Perfil --- */
+
 .sidebar-footer {
   display: flex;
   align-items: center;
@@ -124,14 +122,14 @@ body {
 }
 .logout-link:hover .fa-solid { color: var(--white); }
 
-/* --- ESTADO RECOLHIDO (COLLAPSED) --- */
+
 .sidebar.collapsed {
   width: var(--sidebar-width-collapsed);
 }
 
 .sidebar.collapsed .sidebar-logo {
   opacity: 0;
-  pointer-events: none; /* Impede interação com o logo invisível */
+  pointer-events: none; 
 }
 
 .sidebar.collapsed .sidebar-toggle {
@@ -149,7 +147,7 @@ body {
   justify-content: center;
 }
 
-/* Ajusta o conteúdo principal quando o menu muda de tamanho */
+
 .main-content {
     margin-left: var(--sidebar-width);
     padding: 20px;
