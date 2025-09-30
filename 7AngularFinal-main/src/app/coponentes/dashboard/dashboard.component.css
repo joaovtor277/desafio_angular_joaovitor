@@ -1,0 +1,186 @@
+/* --- Variáveis de Cor e Estilos Globais --- */
+/* --- Paleta de Cores Azulada --- */
+:root {
+  --ford-blue: #002d62;
+  --ford-blue-dark: #001f45;
+  
+  /* MUDANÇAS AQUI */
+  --page-bg: #f0f4fa;            /* Fundo da página agora é um azul bem claro */
+  --border-color: #d0dae8;      /* Bordas com um tom azulado para combinar */
+  --text-primary: #1e1e1e;
+  --text-secondary: #5a6a85;    /* Texto secundário com um tom de azul-acinzentado */
+  --white: #ffffff;             /* Fundo dos cards permanece branco para contraste */
+  --shadow: 0 6px 20px rgba(0, 45, 98, 0.08);
+  --shadow-hover: 0 8px 25px rgba(0, 45, 98, 0.15);
+}
+
+/* Pequeno ajuste no body para usar a nova variável */
+body {
+  background-color: #002d62; /* MUDANÇA AQUI */
+  font-family: 'Poppins', sans-serif;
+  padding: 20px;
+}
+
+/* --- Layout Principal do Dashboard --- */
+.dashboard-container {
+  display: grid;
+  gap: 25px; /* Espaço entre os cards */
+  max-width: 1400px;
+  margin: 0 auto;
+  
+}
+
+.dashboard-title {
+  color: #024aa2;
+  font-weight: 700;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Estilo Padrão dos Cards --- */
+.card {
+  background-color: var(--white);
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #024aa2;
+  margin-bottom: 20px;
+}
+
+/* --- Seletor de Veículos --- */
+.selector-card label {
+  display: block;
+  font-weight: 500;
+  color: #024aa2;
+  margin-bottom: 10px;
+}
+
+#vehicle-select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fcfcfc;
+}
+
+/* --- Grid de Estatísticas e Imagem --- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+/* --- Card de Estatísticas --- */
+.stats-wrapper {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-label {
+  display: block;
+  color: #024aa2;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--ford-blue);
+}
+
+
+.image-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.image-card img {
+  max-width: 100%;
+  max-height: 250px;
+  object-fit: contain;
+}
+
+.image-placeholder {
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.vin-input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.vin-input-group input {
+  flex-grow: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  font-size: 1rem;
+}
+
+.vin-input-group input:focus {
+  outline: none;
+  border-color: var(--ford-blue);
+  box-shadow: 0 0 0 3px rgba(0, 45, 98, 0.1);
+}
+
+.vin-input-group button {
+  padding: 0 25px;
+  border: none;
+  background-color: var(--ford-blue);
+  color: var(--white);
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.vin-input-group button:hover {
+  background-color: var(--ford-blue-dark);
+}
+
+.vin-results {
+  margin-top: 25px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 20px;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 1rem;
+}
+
+.result-item strong {
+  color: #024aa2;
+}
+
+.result-item span {
+  color: #024aa2;
+  font-weight: 500;
+}

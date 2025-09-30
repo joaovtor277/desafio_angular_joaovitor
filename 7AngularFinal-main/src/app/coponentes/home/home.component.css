@@ -1,0 +1,161 @@
+/* --- Estilos Globais e Reset --- */
+/* Importando Font Awesome se ainda não tiver */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css');
+
+/* --- Estilos Gerais --- */
+:root {
+  --ford-blue: #002d62;
+  --ford-blue-dark: #001f45;
+  --text-light: #e0e0e0;
+  --white: #ffffff;
+  --sidebar-width: 260px;
+  --sidebar-width-collapsed: 88px;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  transition: padding-left 0.4s ease-in-out;
+}
+
+/* --- Estrutura do Sidebar --- */
+.sidebar {
+  width: var(--sidebar-width);
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: var(--ford-blue);
+  display: flex;
+  flex-direction: column;
+  transition: width 0.4s ease-in-out;
+}
+
+/* --- Cabeçalho e Botão de Toggle --- */
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 25px;
+}
+
+.sidebar-logo {
+  height: 75px;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.sidebar-toggle {
+  background: transparent;
+  border: none;
+  color: var(--text-light);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+
+/* --- Links do Menu --- */
+.menu-links {
+  list-style: none;
+  padding: 10px 0;
+  flex-grow: 1; /* Faz esta seção crescer para empurrar o rodapé para baixo */
+}
+
+.menu-links li a {
+  display: flex;
+  align-items: center;
+  padding: 15px 25px;
+  margin: 5px 12px;
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 8px;
+  white-space: nowrap; /* Impede que o texto quebre linha durante a animação */
+}
+
+.menu-links li a .fa-solid {
+  font-size: 1.3rem;
+  margin-right: 20px;
+  min-width: 30px;
+  text-align: center;
+}
+
+.menu-links li a:hover {
+  background-color: var(--ford-blue-dark);
+}
+
+.menu-links li a.active {
+  background-color: var(--white);
+  color: var(--ford-blue);
+}
+
+/* --- Rodapé com Perfil --- */
+.sidebar-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+.user-details {
+  display: flex;
+  flex-direction: column;
+}
+.user-name { font-weight: 600; color: var(--white); }
+.user-role { font-size: 0.8rem; color: var(--text-light); }
+
+.logout-link .fa-solid {
+  color: var(--text-light);
+  font-size: 1.4rem;
+  transition: color 0.3s;
+}
+.logout-link:hover .fa-solid { color: var(--white); }
+
+/* --- ESTADO RECOLHIDO (COLLAPSED) --- */
+.sidebar.collapsed {
+  width: var(--sidebar-width-collapsed);
+}
+
+.sidebar.collapsed .sidebar-logo {
+  opacity: 0;
+  pointer-events: none; /* Impede interação com o logo invisível */
+}
+
+.sidebar.collapsed .sidebar-toggle {
+  transform: rotate(180deg);
+}
+
+.sidebar.collapsed .text,
+.sidebar.collapsed .user-details {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.sidebar.collapsed .menu-links li a,
+.sidebar.collapsed .sidebar-footer {
+  justify-content: center;
+}
+
+/* Ajusta o conteúdo principal quando o menu muda de tamanho */
+.main-content {
+    margin-left: var(--sidebar-width);
+    padding: 20px;
+    transition: margin-left 0.4s ease-in-out;
+}
+
+.sidebar.collapsed ~ .main-content {
+    margin-left: var(--sidebar-width-collapsed);
+}

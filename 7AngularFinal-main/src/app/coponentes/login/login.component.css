@@ -1,0 +1,161 @@
+/* Importação da fonte Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* --- Variáveis de Cores (Ford Themed) --- */
+:root {
+  --ford-blue: #002d62;
+  --ford-blue-dark: #001f45;
+  --light-gray: #f0f4fa; /* Fundo mais claro e azulado */
+  --border-color: #d0dae8;
+  --text-primary: #1e1e1e;
+  --text-secondary: #5a6a85;
+  --white: #ffffff;
+  --shadow: 0 8px 25px rgba(0, 45, 98, 0.15);
+}
+
+.login-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 50px;
+  background: linear-gradient(200deg, var(--ford-blue-dark) 0%, var(--ford-blue) 100%);
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+ background: linear-gradient(200deg, var(--ford-blue-dark) 0%, var(--ford-blue) 100%);
+}
+
+/* --- Wrapper do Login (Fundo geral) --- */
+.login-wrapper {
+  width: 100%;
+  max-width: 650px; /* Largura máxima do card de login */
+  padding: 20px;
+}
+
+/* --- Card de Login --- */
+.login-card {
+  background-color: #002d62;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  padding: 40px;
+  text-align: center;
+  border: 2px solid var(--ford-blue );
+}
+
+.login-header {
+  margin-bottom: 30px;
+}
+
+.login-logo {
+  max-width: 150px; 
+  margin-bottom: 20px;
+}
+
+.login-header h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.login-header p {
+  font-size: 1rem;
+  color: white;
+}
+
+.login-form {
+  width: 100%;
+}
+
+.form-group {
+  text-align: left; /* Alinha labels e inputs à esquerda */
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--ford-blue);
+  box-shadow: 0 0 0 3px rgba(0, 45, 98, 0.1);
+}
+
+/* --- Checkbox "Lembrar-me" --- */
+.form-check-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+  text-align: left;
+  color: white
+}
+
+.form-check-input {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  accent-color: var(--ford-blue); /* Cor do checkbox */
+}
+
+.form-check-label {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+/* --- Botão de Login --- */
+.btn-login {
+  width: 100%;
+  padding: 15px;
+  background-color: white;
+  color: #002d62;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.btn-login:hover {
+  background-color: var(--ford-blue-dark);
+  transform: translateY(-2px);
+}
+
+/* --- Links de Rodapé do Login --- */
+.login-footer-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.login-footer-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.login-footer-links a:hover {
+  color: var(--ford-blue-dark);
+  text-decoration: underline;
+}

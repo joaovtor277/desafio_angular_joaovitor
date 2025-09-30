@@ -1,0 +1,55 @@
+<div class="login-page-container">
+  <div class="login-wrapper">
+    <div class="login-wrapper">
+      <div class="login-card">
+        <div class="login-header">
+          <img
+            src="https://www.carlogos.org/logo/Ford-logo-2003-1366x768.png"
+            alt="Logo Ford"
+            class="login-logo"
+          />
+          <h2>Bem-vindo à Ford</h2>
+          <p>Faça login para acessar o painel de controle.</p>
+        </div>
+
+        <form #loginForm="ngForm" (ngSubmit)="login()" class="login-form">
+          <div class="form-group">
+            <label for="nome">Usuário (E-mail)</label>
+            <input
+              type="email"
+              class="form-control"
+              id="nome"
+              [(ngModel)]="usuario.nome"
+              name="nome"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="senha">Senha</label>
+            <input
+              type="password"
+              class="form-control"
+              id="senha"
+              [(ngModel)]="usuario.senha"
+              name="senha"
+              required
+            />
+          </div>
+
+          <div class="form-check-group">
+            <input type="checkbox" class="form-check-input" id="rememberMe" />
+            <label class="form-check-label" for="rememberMe">Lembrar-me</label>
+          </div>
+
+          <button type="submit" class="btn btn-login">Entrar</button>
+
+          <div class="login-footer-links">
+            <a href="#" class="forgot-password">Esqueceu a senha?</a>
+            <a href="#" class="register-link">Criar conta</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
